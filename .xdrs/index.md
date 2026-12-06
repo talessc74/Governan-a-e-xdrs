@@ -20,8 +20,7 @@ Defines how the XDRS framework works: structure, standards, document types, vers
 
 ### _local (reserved)
 
-Project-local decisions created through ARGUS deliberations. These records stay in this
-workspace only and are not distributed to other contexts. Decisions here override all
-other scopes.
-
-[View scope _local](_local/index.md)
+Project-local decisions created through ARGUS deliberations. This scope stays in this
+workspace only, is not linked from this shared index, and is not distributed to other
+contexts. It is always the last scope, so its decisions override all other scopes.
+Read its index at `.xdrs/_local/index.md` before any action.
