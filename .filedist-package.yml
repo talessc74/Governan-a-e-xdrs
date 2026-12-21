@@ -4,6 +4,7 @@ sets:
     selector:
       exclude:
         - .xdrs/index.md
+        - AGENTS.md
         - "**/*.test.js"
         - "**/*.test.int.js"
         - "**/*.test.int.report"
